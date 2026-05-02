@@ -1,0 +1,32 @@
+      @font-face {
+          font-family: "AirbusFont";
+          src: url("https://cdn.jsdelivr.net/gh/ANNO-Rity/AIRBUS-Logo-Font@main/AirbusLogoFont-Regular.ttf") format("truetype");
+          font-weight: normal;
+          font-style: normal;
+          font-display: swap;
+      }
+
+      .airbus-text {
+          font-family: "AirbusFont", sans-serif;
+      }
+
+      .hero-gradient {
+          background: linear-gradient(135deg, #00205b 0%, #005587 100%);
+      }
+
+      .glass-card {
+          background: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(10px);
+          border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .custom-shadow {
+          box-shadow:
+              0 20px 25px -5px rgba(0, 32, 91, 0.1),
+              0 10px 10px -5px rgba(0, 32, 91, 0.04);
+      }
+
+#downloader {
+    background: linear-gradient(135deg, #00205b 0%, #005587 100%);
+    margin-top: 15%;
+}
